@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="methods">
+<groups>
+	<run>
+		<include name="ErrorHandling"></include>
+	</run>
+</groups>
+  <test thread-count="5" name="Order Tests">
+    <classes>
+      <class name="RahulshettyAcademy.Test.OrdersTest"/>
+     </classes>
+  </test>
+  
+  <test thread-count="5" name="ErrorValidation Tests">
+    <classes>   
+      <class name="RahulshettyAcademy.Test.ErrorValidationTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
